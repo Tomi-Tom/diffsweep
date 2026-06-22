@@ -1,0 +1,48 @@
+{
+  "name": "@tomi_tom/diffsweep",
+  "version": "0.1.1",
+  "description": "Zero-config CLI that sweeps your staged git changes for leftovers you'll regret pushing: debug statements, focused tests, conflict markers, secrets and more.",
+  "keywords": [
+    "git",
+    "diff",
+    "pre-commit",
+    "pre-push",
+    "lint",
+    "hook",
+    "console.log",
+    "debugger",
+    "secrets",
+    "code-review",
+    "cli"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "diffsweep": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
